@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Young+Serif&display=swap');
+
+:root {
+  color-scheme: light;
+  --chalk: #0D0D0F;
+  --paper: #19171D;
+  --paper-hi: #221F29;
+  --deep: #060608;
+  --stem: #FCFAEE;
+  --stem-soft: #B3AEBF;
+  --tagline: #FF2D9A;
+  --peony: #FF2D9A;
+  --marigold: #FF2D9A;
+  --on-accent: #0D0D0F;
+  --line: #2C2934;
+  --logo-blend: multiply; /* switch to "screen" if your logo has a black background */
+  --font-display: 'Young Serif', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  font-family: var(--font-ui);
+  line-height: 1.55;
+  font-weight: 400;
+  background: var(--chalk);
+  color: var(--stem);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--chalk);
+  color: var(--stem);
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.12;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+p { margin: 0; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+ul, ol, dl, dd { margin: 0; padding: 0; }
+li { list-style: none; }
+
+:focus-visible {
+  outline: 3px solid var(--peony);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+::selection { background: var(--peony); color: var(--on-accent); }
